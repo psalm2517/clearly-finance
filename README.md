@@ -104,12 +104,6 @@ All database access goes through one repository, and money is stored as
 integer cents. Schema changes are versioned migrations with tests that
 upgrade a real database of each older shape.
 
-## Coming next
-
-- Flathub submission
-- An Investments tab
-- Android build, and eventually Windows and macOS builds
-
 ## AI disclosure
 
 This project was built with AI assistance, directed by me.
